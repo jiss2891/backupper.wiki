@@ -1,0 +1,15 @@
+Frontend
+========
+
+* Separate frontend from backend, by using some of the following technologies:
+    * Vue.js
+    * Ember.js
+    * React.js
+
+
+Backend
+=======
+
+* Ease frontend development by creating a rest api around the backend, using Django Rest Framework.
+* Replace cron jobs with Celery.
+* Improve table relationships by removing multitable inheritance.
