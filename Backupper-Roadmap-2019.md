@@ -1,7 +1,7 @@
 Code Style
 ==========
 
-* Translate comments and Readme.md to English.
+* Translate comments, messages and Readme.md to English.
 
 Frontend
 ========
