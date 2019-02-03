@@ -1,0 +1,5 @@
+Welcome to the backupper wiki!
+
+Please be free to contribute to this project.
+
+See the roadmap 2019.
