@@ -1,3 +1,8 @@
+Code Style
+==========
+
+* Translate comments and Readme.md to English.
+
 Frontend
 ========
 
